@@ -2,11 +2,11 @@
 
 애니메이션별 리타기팅 사용 여부를 저장하고 블루프린트에서 읽습니다.
 
-버전 미검증 · C++ · 코드 스니펫
+UE 5.7 · C++ · 플러그인
 
 ## 설치 및 사용
 
-1. AnimRetargetMetaData.h와 .cpp를 프로젝트의 C++ 모듈에 복사합니다.
+1. AnimRetargetMetaData 폴더를 프로젝트의 Plugins 아래에 복사합니다. 기존에 같은 클래스의 원본 코드를 설치했다면 중복 컴파일되지 않도록 먼저 정리하세요.
 2. 모듈을 빌드한 뒤 애니메이션 에셋에 Animation Retarget Settings 메타데이터를 추가합니다.
 3. 블루프린트에서 Should Use Retarget의 반환값으로 재생 경로를 선택합니다.
 

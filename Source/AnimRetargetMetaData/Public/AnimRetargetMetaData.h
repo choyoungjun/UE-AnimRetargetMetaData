@@ -9,7 +9,7 @@ class UAnimationAsset;
 
 /** Per-asset playback policy. This does not perform retargeting itself. */
 UCLASS(BlueprintType, EditInlineNew, DisplayName = "Animation Retarget Settings")
-class UAnimRetargetMetaData : public UAnimMetaData
+class ANIMRETARGETMETADATA_API UAnimRetargetMetaData : public UAnimMetaData
 {
     GENERATED_BODY()
 
@@ -20,7 +20,7 @@ public:
 };
 
 UCLASS()
-class UAnimRetargetBlueprintLibrary : public UBlueprintFunctionLibrary
+class ANIMRETARGETMETADATA_API UAnimRetargetBlueprintLibrary : public UBlueprintFunctionLibrary
 {
     GENERATED_BODY()
 
@@ -35,3 +35,4 @@ public:
         const UAnimationAsset* Animation,
         bool bDefaultUseRetarget = false);
 };
+

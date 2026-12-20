@@ -1,0 +1,15 @@
+{
+  "CanContainContent": false,
+  "Modules": [
+    {
+      "Type": "Runtime",
+      "Name": "AnimRetargetMetaData",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "FriendlyName": "AnimRetargetMetaData",
+  "Version": 1,
+  "FileVersion": 3,
+  "VersionName": "0.2.0",
+  "Category": "SKOTOS LAB"
+}
